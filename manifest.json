@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Customizer",
+  "version": "3.2.5",
+  "description": "Organize YouTube, filter recommendations, bookmark moments and set pause timers.",
+  "optional_host_permissions": [
+    "https://returnyoutubedislikeapi.com/*"
+  ],
+  "permissions": [
+    "storage",
+    "downloads",
+    "notifications",
+    "alarms",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Customizer",
+    "default_icon": {
+      "16": "icon16.png",
+      "24": "icon24.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "64": "icon64.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "site.js"
+      ],
+      "css": [
+        "feed.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "24": "icon24.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "64": "icon64.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "minimum_chrome_version": "130",
+  "options_page": "studio.html"
+}

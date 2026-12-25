@@ -1,0 +1,86 @@
+:root{font:15px/1.55 "Segoe UI",system-ui,sans-serif;color-scheme:dark;--bg:#07152c;--panel:#10233f;--edge:#304664;--text:#f2f6ff;--dim:#b6c8e3;--gold:#ffda89;--tint:#233959}
+.light{color-scheme:light;--bg:#f2f6fc;--panel:white;--edge:#c3d1e3;--text:#152640;--dim:#455d7a;--gold:#77500a;--tint:#e1eafa}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 4vw 60px;max-width:1180px;background:var(--bg);color:var(--text);overflow-wrap:anywhere}
+header,footer,.line,label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid var(--edge);margin-bottom:32px;font-size:17px}
+header button{margin-inline-start:auto}
+#badge,.tag{color:var(--gold);font-size:12px;letter-spacing:1.2px;font-weight:bold}
+.shell{display:grid;grid-template-columns:220px minmax(0,1fr);gap:4vw}
+nav{display:flex;flex-direction:column;gap:5px}
+nav button{display:flex;justify-content:space-between;align-items:center;text-align:start;border-color:transparent;background:none}
+nav .active,button:hover{background:var(--tint);border-color:var(--edge)}
+h1{font-size:clamp(27px,4vw,39px);line-height:1.12;letter-spacing:-.8px;margin:8px 0 22px}
+h2{font-size:19px;margin:0 0 8px}
+p,small{color:var(--dim);margin:6px 0 14px;white-space:pre-line}
+section,dialog{background:var(--panel);border:1px solid var(--edge);border-radius:19px;margin:14px 0;padding:clamp(15px,3vw,26px);color:inherit}
+dialog{max-width:min(430px,90vw);margin:auto}dialog::backdrop{background:#020d20b8}
+.hero{background:radial-gradient(ellipse at top right,#dbaf5529,transparent 74%),var(--panel)}
+.price{font-size:30px;font-weight:650;letter-spacing:-.6px}
+button,input,select,textarea{min-width:0;max-width:100%;font:inherit;border:1px solid var(--edge);border-radius:10px;padding:8px 13px;color:inherit;background:var(--bg)}
+button{cursor:pointer;background:var(--tint);font-size:14px;font-weight:550;border-color:var(--dim)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold)}
+.primary,.primary:hover{color:#2b200c;background:#ffda89;border-color:#ffedcb}
+button:disabled{opacity:.55;cursor:default}
+.line{margin-block:12px}.line b{flex:1;min-width:116px}
+input[type=color]{width:58px;height:38px;padding:4px}
+input[type=checkbox]{accent-color:#bc9135;width:17px;height:17px}
+label{margin:10px 0}textarea{width:100%;min-height:120px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px}.grid section{margin:0}
+#notice:not(:empty){position:sticky;top:8px;z-index:2;background:var(--tint);padding:12px;border:1px solid var(--gold);border-radius:10px;margin-bottom:12px}
+@media(max-width:740px){.shell{display:block}nav{flex-flow:row wrap;margin-bottom:22px}nav button{gap:5px;padding:6px 8px}header{margin-bottom:14px}}
+
+/* Reading order, label hierarchy and keyboard focus */
+body{font-size:15px;line-height:1.55}
+nav{align-self:start;position:sticky;top:14px}
+nav button{gap:8px;line-height:1.35;padding:11px 12px}
+nav .tag{white-space:nowrap;font-size:10px}
+main{min-width:0}
+section>p,dialog p,details p{max-width:68ch}
+section h2{font-size:18px}
+p{margin:7px 0 16px}
+section> :last-child{margin-bottom:0}
+button{padding:9px 15px;line-height:1.4}
+label,button,select{cursor:pointer}
+.field{flex-direction:column;align-items:stretch;gap:6px;max-width:100%;min-width:0;margin:14px 0}
+.field b,legend{font-size:14px;color:var(--text);font-weight:600}
+.field select{width:100%}
+.field input[type=number]{max-width:190px}
+.times,.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:16px}
+.times .field{margin:0}
+.week{display:flex;flex-wrap:wrap;padding:0;gap:8px;border:none;margin:20px 0;min-width:0}
+.week legend{padding:0;margin:0 0 8px}
+.week label,.choices label{padding:8px 10px;margin:0;border:1px solid var(--edge);border-radius:10px;background:var(--bg);gap:7px}
+.week label:has(:checked){border-color:var(--dim);background:var(--tint)}
+.week input{margin:0}
+.tip{padding:12px 15px;background:var(--tint);border-inline-start:3px solid var(--gold);border-radius:5px 10px 10px 5px;font-size:14px;color:var(--text)}
+.sample{border-radius:14px;padding:18px}
+.choices label{font-size:14px}
+.choices input{padding:2px;cursor:pointer}
+details{border-top:1px solid var(--edge);padding-top:14px;margin:18px 0}
+summary{cursor:pointer;font-weight:600;color:var(--dim);font-size:14px}
+details[open] summary{margin-bottom:10px}
+details p{font-size:14px}
+.shortcut{border-bottom:1px solid var(--edge);padding:8px 0 14px}
+.shortcut select{min-width:112px}
+.shortcut button{background:transparent}
+.line button{max-width:100%}
+input[type=password]{flex:1 1 220px}
+dialog{box-shadow:0 18px 70px #02091560}
+dialog h2{color:var(--gold)}
+dialog footer{justify-content:flex-end}
+@media(max-width:740px){nav{position:static}nav button{padding:7px 9px}header{gap:6px}.line b{flex-basis:100%}h1{font-size:26px}section{padding:16px}.shortcut select{flex:1}.choices{gap:9px}.week label{padding:7px}}
+@media(max-height:680px){nav{position:static}}
+
+button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.field select{min-width:0;text-overflow:ellipsis}fieldset label:focus-within{outline:2px solid var(--gold)}#page>h2{margin-top:26px}.grid section{display:flex;flex-direction:column;align-items:start}.grid section button{margin-top:auto}section>small.tag{display:block;margin-bottom:6px}header b{min-width:0}dialog{max-height:90vh;overflow:auto}details>button{margin-block-start:10px}
+
+#page a{color:var(--text);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}#page a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.supportEmail{display:inline-block;max-width:100%;color:var(--gold)!important;font-weight:600}.policyList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));list-style:none;padding:0;gap:10px 18px;margin-block:16px}.policyList a{display:block;padding-block:5px}.saleSummary{border-block:1px solid var(--edge);padding:8px 0 14px;margin-bottom:16px}.saleSummary p{font-size:14px}.saleSummary .policyList{margin:8px 0 16px;font-size:14px}nav{max-height:calc(100vh - 30px);overflow-y:auto}@media(max-width:740px){nav{max-height:none}}
+
+#purchaseReview{width:min(620px,92vw);max-width:92vw;max-height:90vh;overflow:auto}
+#usePromo{border-color:var(--gold);color:var(--gold)}
+.promoGuide{background:var(--tint);border-inline-start:3px solid var(--gold);border-radius:10px;padding:14px 16px;margin-block:14px}
+.promoGuide b{color:var(--gold)}.promoGuide p{margin:5px 0 0;color:var(--text)}
+
+.sellerLink{margin-block:6px 14px}.checkoutReason{color:var(--text)}
+
+.tipIcon{object-fit:contain;vertical-align:middle;margin-inline-end:8px}dialog p{white-space:pre-line}

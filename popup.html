@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Youtube Customizer - Browser extension</title><link rel="icon" type="image/png" sizes="32x32" href="icon32.png"><link rel="stylesheet" href="popup.css">
+<header><img width="34" height="34" src="icon128.png" alt=""><h1>Youtube Customizer<small>Browser extension</small></h1><select id="language" title="Language" aria-label="Language"></select><button id="theme" title="Switch light and dark mode">☼</button></header>
+<div class="line" id="tier"></div><section id="bookmarks"><div class="line"><strong>Bookmarks</strong><button id="mark">＋ Save moment</button></div><div id="marks"></div></section>
+<nav></nav><div id="feedback" role="status"></div>
+<main>
+<article id="Player">
+<p id="offNote">Master power is off. Choose features, then turn it on below.</p><div class="line"><strong id="playing">Current video</strong></div>
+<div class="bar" id="steps"><button id="prev">│◀ &nbsp; Previous frame</button><button id="next">Next frame &nbsp; ▶│</button></div>
+<button id="timerButton">◷ &nbsp; Pause timer</button>
+<form hidden id="timer">
+<p>For half an hour, enter 30 in Minutes and choose Start timer. Switching videos cancels the timer.</p><div class="bar"><label>Hours<input type="number" min="0" max="999" placeholder="0"></label><label>Minutes<input type="number" min="0" max="59" placeholder="0"></label><label>Seconds<input type="number" min="0" max="59" placeholder="0"></label></div>
+<div class="bar"><button>Start timer</button><button id="cancel" type="button">Cancel timer</button></div>
+</form>
+<section id="playerPrefs"></section>
+<details><summary>Reminders &amp; hidden videos</summary><div id="tasks"></div></details>
+</article>
+<article id="Feed" hidden><p id="feedGuide"></p><section id="filters"></section></article>
+<article id="Folders" hidden><div class="inside" hidden><h2>Subscription folders</h2><p>Open a folder to filter your Subscriptions page. Choose All subscriptions to see every channel again.</p><button id="all">All subscriptions</button><div id="groups"></div></div><div class="gate"></div></article>
+<article id="Time" hidden><div class="inside" hidden><div class="line"><h2>Watch time</h2><select id="range"><option value="1">Today</option><option value="7">7 days</option><option value="30">30 days</option></select></div><section id="chart"></section><div id="channels"></div><section id="statsPrefs"></section><p>Two videos playing at the same time count only once. Deleting these totals leaves your YouTube history alone.</p><button id="clear">Delete saved watch time</button></div><div class="gate"></div></article>
+<article id="Menu" hidden><h2>Video menu actions</h2><p id="menuGuide"></p><section id="custom"></section><details><summary>Hide YouTube buttons</summary><p id="stockGuide"></p><section id="stock"></section></details></article>
+</main>
+<footer></footer>
+<dialog id="proSoonDialog" aria-labelledby="proSoonTitle"><h2 id="proSoonTitle"></h2><p></p><button type="button"></button></dialog>
+<script src="languages.js"></script><script src="settings.js"></script><script src="words.js"></script><script src="launch-copy.js"></script><script src="tier.js"></script><script src="popup.js"></script></html>
+
+

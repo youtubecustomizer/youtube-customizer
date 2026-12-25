@@ -1,0 +1,45 @@
+html.ytc-no-shorts :is(ytd-reel-shelf-renderer,ytd-reel-item-renderer,ytm-shorts-lockup-view-model,ytm-shorts-lockup-view-model-v2,ytd-shorts-lockup-view-model),
+html.ytc-no-shorts :is(ytd-guide-entry-renderer,ytd-mini-guide-entry-renderer,yt-tab-shape,ytd-rich-item-renderer,ytd-video-renderer,ytd-grid-video-renderer,ytd-compact-video-renderer,yt-lockup-view-model,ytd-playlist-video-renderer):has(a[href^="/shorts"]),
+html.ytc-no-shorts :is(ytd-rich-section-renderer,ytd-rich-shelf-renderer,grid-shelf-view-model,ytd-item-section-renderer > #contents > ytd-shelf-renderer):has(ytm-shorts-lockup-view-model,ytm-shorts-lockup-view-model-v2,ytd-reel-item-renderer,a[href^="/shorts/"]),
+[data-ytc-off]{display:none!important}
+.ytc-actions,.ytc-actions button{background:transparent!important;color:var(--ytc-ink,inherit)!important}
+.ytc-actions button{appearance:none;box-sizing:border-box;cursor:pointer;display:flex;gap:16px;align-items:center;width:100%;padding:0 16px;min-height:var(--ytc-row,40px);border:0;border-radius:0;font:var(--ytc-font,400 14px Roboto,Arial,sans-serif);white-space:nowrap;text-align:start}
+.ytc-actions button:is(:hover,:focus-visible){background:color-mix(in srgb,currentColor 10%,transparent)!important}
+.ytc-actions svg{width:24px;height:24px;flex:none}
+.ytc-expand:has(.ytc-actions){max-height:none!important;height:auto!important;overflow-y:visible!important}
+.ytc-frame:has(.ytc-actions){height:auto!important;max-height:calc(100dvh - 16px)!important;overflow-y:auto!important;overscroll-behavior:contain;translate:0 var(--ytc-shift,0px)!important}
+#ytc-toast{position:fixed;bottom:36px;left:50%;transform:translateX(-50%);background:#102340;color:white;padding:14px 22px;border-radius:12px;font:15px "Segoe UI",sans-serif;z-index:2147483647}
+[data-yc-hide]{display:none!important}
+[data-yc-blur]{position:relative!important;cursor:pointer}
+[data-yc-blur]>*{filter:blur(18px)!important;pointer-events:none!important}
+[data-yc-blur]::after{content:attr(data-yc-label);position:absolute;inset:0;display:grid;place-items:center;color:white;background:#061127ac;font:600 14px "Segoe UI",sans-serif;border-radius:14px;z-index:10}
+.yc-preview :is(ytd-video-preview,ytd-moving-thumbnail-renderer,#video-preview,yt-animated-thumbnail-view-model){display:none!important}
+html.yc-oled,html.yc-oled :is(body,ytd-app,ytd-masthead,ytd-page-manager,ytd-watch-flexy,#page-manager,#masthead-container,ytd-browse,#guide-content,ytd-mini-guide-renderer,ytd-rich-grid-renderer,#chips-wrapper){--yt-spec-base-background:#000!important;--yt-spec-general-background-a:#000!important;--yt-spec-text-primary:#fff!important;--yt-spec-text-secondary:#bbb!important;--yt-spec-raised-background:#101010!important;--yt-spec-icon-active-other:#fff!important;background-color:#000!important;color:white!important}
+.yc-oled #cinematics{display:none!important}
+.yc-cinema :is(#masthead-container,#secondary,#below,#guide-wrapper,ytd-mini-guide-renderer){opacity:.12;transition:opacity .2s}
+.yc-cinema :is(#masthead-container,#secondary,#below,#guide-wrapper,ytd-mini-guide-renderer):hover{opacity:1}
+.yc-cinema :is(ytd-watch-flexy,ytd-app,#page-manager){background:black!important}
+#yc-refresh{cursor:pointer;border:none;border-radius:50%;background:transparent;color:var(--yt-spec-text-primary);font:26px Arial;width:40px;height:40px;margin-right:8px}
+#yc-refresh:hover{background:#8996a833}
+.yc-choice{margin:auto;background:var(--yt-spec-raised-background,#142541);color:var(--yt-spec-text-primary,white);padding:20px;border:0;border-radius:18px;width:290px;font:15px "Segoe UI",sans-serif;box-shadow:0 12px 48px #0004}
+.yc-choice::backdrop{background:#0008}
+.yc-choice h3{margin:0 0 12px}
+.yc-choice button{display:block;background:transparent;cursor:pointer;padding:10px 12px;width:100%;text-align:left;color:inherit;border:none;border-radius:8px;font:inherit}
+.yc-choice button:hover{background:#879ab733}
+.ytc-actions.yc-tight button{min-height:30px}.ytc-actions.yc-tight svg{width:20px;height:20px}
+
+.ytc-actions button{white-space:normal;overflow-wrap:anywhere;line-height:1.25;max-width:min(360px,90vw);text-align:start;padding-block:5px}.yc-choice button{text-align:start}
+#yc-reminder-notice{width:min(345px,calc(100vw - 64px));border-radius:18px;padding:22px}
+#yc-reminder-notice h3{font:600 18px/1.4 "Segoe UI",sans-serif;margin:0 0 16px}
+#yc-reminder-notice label{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:14px}
+#yc-reminder-notice input{width:17px;height:17px;margin:0;accent-color:#3ea6ff;cursor:pointer}
+#yc-reminder-notice button{margin-block-start:20px;margin-inline-start:auto;background:#bcdcff;color:#0c223d;font-weight:600;padding:9px 22px;border-radius:24px;text-align:center;width:auto}
+#yc-reminder-notice button:hover{background:#a3cfff}
+
+/* Hide Playables without hiding ordinary gaming videos or the entire feed. */
+html.ytc-no-playables :is(ytd-guide-entry-renderer,ytd-mini-guide-entry-renderer,yt-tab-shape,yt-chip-cloud-chip-renderer,yt-chip-cloud-chip-view-model,ytd-rich-item-renderer,ytd-video-renderer,ytd-grid-video-renderer,ytd-compact-video-renderer,yt-lockup-view-model):has(a:is([href="/playables"],[href^="/playables/"],[href^="/playables?"],[href="https://www.youtube.com/playables"],[href^="https://www.youtube.com/playables/"],[href^="https://www.youtube.com/playables?"])),
+html.ytc-no-playables :is(ytd-rich-section-renderer,ytd-rich-shelf-renderer,ytd-shelf-renderer,grid-shelf-view-model,yt-shelf-view-model):not(:has(a[href*="/watch?"],a[href*="/shorts/"])):has(a:is([href="/playables"],[href^="/playables/"],[href^="/playables?"],[href="https://www.youtube.com/playables"],[href^="https://www.youtube.com/playables/"],[href^="https://www.youtube.com/playables?"])),
+html.ytc-no-playables :is(ytd-playable-renderer,ytd-playables-shelf-renderer,ytd-game-card-renderer,yt-playable-view-model,yt-playables-shelf-view-model){display:none!important}
+
+.ytc-estimate{display:inline-block;margin-inline:5px 2px;font:500 14px/1.2 Roboto,Arial,sans-serif;color:inherit;white-space:nowrap;pointer-events:auto}button:has(>.ytc-estimate){width:auto!important;min-width:fit-content!important;padding-inline:10px!important}
+
