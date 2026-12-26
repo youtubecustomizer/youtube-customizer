@@ -2,7 +2,7 @@
 
 A free Chrome extension for customizing desktop YouTube. This repository makes the v3.2.5 release source available for public inspection.
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/youtube-customizer/fghkifiicjmdcmencefbbhlmcchmojpe) · [Official website](https://youtube-customizer.pages.dev/) · [Privacy policy](legal/privacy.md)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/youtube-customizer/fghkifiicjmdcmencefbbhlmcchmojpe) · [Official website](https://youtube-customizer.pages.dev/) · [Privacy policy](https://youtube-customizer.pages.dev/privacy) · [All policies in 25 languages](https://youtube-customizer.pages.dev/support)
 
 ## Features
 
@@ -12,6 +12,8 @@ A free Chrome extension for customizing desktop YouTube. This repository makes t
 - Pro features are coming soon; no Pro checkout is active in this version.
 
 ## Privacy and security
+
+Use the language selector on the [official policy pages](https://youtube-customizer.pages.dev/support) to read a translation or return to the English original. Translations are automatic and provided for reference. The [privacy policy bundled with v3.2.5](legal/privacy.md) is preserved here with the release source.
 
 You can read the actual extension scripts here without installing anything. The manifest does not request the browser cookies permission. The release scripts do not contain calls to the browser cookies API or reads of document.cookie. The extension does interact with desktop YouTube page content for its features; settings and saved data are stored locally. Optional estimated dislike counts request access to the independent Return YouTube Dislike API. Its request sends the video ID, with credentials omitted, and the service receives normal connection information such as IP address. Thumbnail requests and user-clicked external links may also contact their respective destinations. Optional Tip buttons open Ko-fi in a separate tab; they do not unlock features.
 
