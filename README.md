@@ -11,6 +11,15 @@ A free Chrome extension for customizing desktop YouTube. This repository makes t
 - Save thumbnails, customize the three-dot menu and enable optional estimated dislike counts.
 - Pro features are coming soon; no Pro checkout is active in this version.
 
+## Quick guides
+
+- [Hide YouTube Shorts on desktop Chrome](https://youtube-customizer.pages.dev/guides/hide-youtube-shorts/)
+- [Hide videos you’ve already watched](https://youtube-customizer.pages.dev/guides/hide-watched-youtube-videos/)
+- [Save and revisit video timestamps](https://youtube-customizer.pages.dev/guides/bookmark-youtube-timestamps/)
+- [Set a YouTube pause timer](https://youtube-customizer.pages.dev/guides/youtube-pause-timer/)
+
+On a phone? The official website explains how to use Chrome’s **Add to Desktop** option when available, then finish installation on your computer.
+
 ## Privacy and security
 
 Use the language selector on the [official policy pages](https://youtube-customizer.pages.dev/support) to read a translation or return to the English original. Translations are automatic and provided for reference. The [privacy policy bundled with v3.2.5](legal/privacy.md) is preserved here with the release source.
